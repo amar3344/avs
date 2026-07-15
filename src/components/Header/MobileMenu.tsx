@@ -6,8 +6,8 @@ interface Props {
 
 const MobileMenu = ({ open }: Props) => {
 
-  if (!open) return null
-
+  if (!open) return null;
+  
   return (
     <div className="lg:hidden bg-white shadow-lg">
 
