@@ -18,7 +18,6 @@ const Footer = () => {
           </p>
 
         </div>
-
         <div>
 
           <h3 className="font-semibold mb-4">
