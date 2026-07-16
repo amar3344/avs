@@ -1,8 +1,9 @@
 import { FaFacebook, FaLinkedin, FaTwitter } from "react-icons/fa";
+import "./Styles.css";
 
 const Footer = () => {
   return (
-    <footer className="bg-slate-900 text-white mt-20">
+    <footer className="announcement-bar">
 
       <div className="container mx-auto px-5 py-16 grid md:grid-cols-4 gap-10">
 

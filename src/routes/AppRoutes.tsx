@@ -1,5 +1,5 @@
 import { createBrowserRouter } from "react-router-dom";
-import Layout from "../components/Layout/Layout";
+import Layout from "../components/Layout";
 
 const Home = () => <h1 className="p-10 text-3xl">Home</h1>;
 const About = () => <h1 className="p-10 text-3xl">About</h1>;

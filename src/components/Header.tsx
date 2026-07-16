@@ -10,15 +10,15 @@ const Header = () => {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 bg-white shadow-sm">
+    <header className="">
 
       <AnnouncementBar />
 
-      <div className="container mx-auto px-5">
+      <div className="">
 
-        <div className="flex justify-between items-center h-20">
+        <div className="">
 
-          <h2 className="text-2xl font-bold text-sky-700">
+          <h2 className="">
             AVS
           </h2>
 
