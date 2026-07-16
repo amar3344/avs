@@ -5,7 +5,7 @@ const Footer = () => {
   return (
     <footer className="announcement-bar">
 
-      <div className="container mx-auto px-5 py-16 grid md:grid-cols-4 gap-10">
+      <div className="announcement-bar">
 
         <div>
 

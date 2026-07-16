@@ -13,7 +13,7 @@ const menu = [
 
 const Navbar = () => {
   return (
-    <nav className="hidden lg:flex items-center gap-8">
+    <nav className="navbar-styles">
 
       {menu.map((item) => (
         <Link

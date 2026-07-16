@@ -30,3 +30,9 @@
 .announcement-bar .announcement-button:hover {
   background-color: #22d3ee;
 }
+
+.navbar-styles{
+  background-color: #097aea;
+  color: white;
+  padding: 10px 0;
+}
