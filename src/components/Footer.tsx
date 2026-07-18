@@ -1,5 +1,9 @@
 import { FaFacebook, FaLinkedin, FaTwitter } from "react-icons/fa";
 import "./Styles.css";
+<<<<<<< Updated upstream
+=======
+import Services from "./Services";
+>>>>>>> Stashed changes
 
 const Footer = () => {
   return (
@@ -39,7 +43,11 @@ const Footer = () => {
         <div>
 
           <h3 className="font-semibold mb-4">
+<<<<<<< Updated upstream
             Services
+=======
+            <Services/>
+>>>>>>> Stashed changes
           </h3>
 
           <ul className="space-y-2">
